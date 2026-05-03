@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohamed Haris – Resume 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --teal: #0D7377;
+    --teal-dark: #085559;
+    --teal-light: #14A0A5;
+    --teal-pale: #E0F4F4;
+    --gold: #D4A017;
+    --gold-light: #FFF3CD;
+    --dark: #0F1923;
+    --mid: #2C3E50;
+    --gray: #6B7F8E;
+    --light: #F4F7F9;
+    --white: #FFFFFF;
+    --accent: #E8F7F7;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: #EAEFF2;
+    color: var(--dark);
+    min-height: 100vh;
+    padding: 30px 20px;
+  }
+
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--white);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+  }
+
+  /* ─── HEADER ─── */
+  .header {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    min-height: 200px;
+  }
+
+  .header-left {
+    background: var(--dark);
+    padding: 40px 40px 36px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .header-left::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 220px; height: 220px;
+    border-radius: 50%;
+    border: 40px solid rgba(13,115,119,0.25);
+  }
+
+  .header-left::after {
+    content: '';
+    position: absolute;
+    bottom: -30px; left: 40px;
+    width: 120px; height: 120px;
+    border-radius: 50%;
+    border: 20px solid rgba(13,115,119,0.15);
+  }
+
+  .name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 58px;
+    letter-spacing: 3px;
+    color: var(--white);
+    line-height: 1;
+    position: relative;
+    z-index: 1;
+  }
+
+  .title-bar {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .title-pill {
+    background: var(--teal);
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: 20px;
+  }
+
+  .exp-badge {
+    background: var(--gold);
+    color: var(--dark);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 5px 12px;
+    border-radius: 20px;
+  }
+
+  .tagline {
+    margin-top: 16px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.6;
+    max-width: 380px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .header-right {
+    background: var(--teal);
+    padding: 36px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .contact-icon {
+    width: 28px;
+    height: 28px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 13px;
+  }
+
+  .contact-text {
+    font-size: 12.5px;
+    color: rgba(255,255,255,0.9);
+    line-height: 1.5;
+  }
+
+  .contact-label {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 1px;
+  }
+
+  /* ─── BODY LAYOUT ─── */
+  .body {
+    display: grid;
+    grid-template-columns: 270px 1fr;
+  }
+
+  /* ─── SIDEBAR ─── */
+  .sidebar {
+    background: var(--light);
+    padding: 32px 24px;
+    border-right: 1px solid #DDE4E9;
+  }
+
+  .sidebar-section { margin-bottom: 32px; }
+
+  .sidebar-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: var(--teal);
+    border-bottom: 2px solid var(--teal);
+    padding-bottom: 6px;
+    margin-bottom: 14px;
+  }
+
+  /* Skill bars */
+  .skill-item { margin-bottom: 10px; }
+
+  .skill-name {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--mid);
+    margin-bottom: 4px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .skill-bar {
+    height: 5px;
+    background: #D5DDE3;
+    border-radius: 3px;
+    overflow: hidden;
+  }
+
+  .skill-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--teal), var(--teal-light));
+    border-radius: 3px;
+  }
+
+  /* Tech tags */
+  .tags-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .tag {
+    background: var(--teal-pale);
+    color: var(--teal-dark);
+    font-size: 10.5px;
+    font-weight: 500;
+    padding: 4px 9px;
+    border-radius: 4px;
+    font-family: 'DM Mono', monospace;
+  }
+
+  .tag.gold {
+    background: var(--gold-light);
+    color: #7A5800;
+  }
+
+  /* Awards */
+  .award-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 10px;
+    padding: 8px 10px;
+    background: var(--white);
+    border-left: 3px solid var(--gold);
+    border-radius: 0 6px 6px 0;
+  }
+
+  .award-icon { font-size: 14px; flex-shrink: 0; margin-top: 1px; }
+
+  .award-text { font-size: 11.5px; color: var(--mid); line-height: 1.4; }
+  .award-text strong { color: var(--dark); font-weight: 600; }
+
+  /* Education */
+  .edu-item { margin-bottom: 14px; }
+  .edu-degree { font-size: 12px; font-weight: 600; color: var(--dark); }
+  .edu-school { font-size: 11.5px; color: var(--teal); margin: 2px 0; }
+  .edu-year { font-size: 11px; color: var(--gray); font-family: 'DM Mono', monospace; }
+
+  /* Hobbies */
+  .hobby-grid { display: flex; flex-wrap: wrap; gap: 6px; }
+  .hobby-pill {
+    background: var(--white);
+    border: 1px solid #C8D6DF;
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    color: var(--gray);
+  }
+
+  /* ─── MAIN CONTENT ─── */
+  .main { padding: 32px 36px; }
+
+  .section { margin-bottom: 30px; }
+
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 18px;
+    letter-spacing: 2.5px;
+    color: var(--dark);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .section-title::after {
+    content: '';
+    flex: 1;
+    height: 1.5px;
+    background: linear-gradient(90deg, var(--teal), transparent);
+  }
+
+  .section-title span {
+    background: var(--teal);
+    color: var(--white);
+    width: 26px; height: 26px;
+    border-radius: 6px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px;
+  }
+
+  /* Summary */
+  .summary-text {
+    font-size: 13px;
+    color: var(--mid);
+    line-height: 1.75;
+    padding: 16px 18px;
+    background: var(--accent);
+    border-left: 4px solid var(--teal);
+    border-radius: 0 8px 8px 0;
+  }
+
+  /* Onsite highlight */
+  .onsite-banner {
+    background: linear-gradient(135deg, #0F1923 0%, #1A3A3D 100%);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .onsite-icon {
+    font-size: 28px;
+    flex-shrink: 0;
+  }
+
+  .onsite-content { flex: 1; }
+
+  .onsite-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 4px;
+  }
+
+  .onsite-sub {
+    font-size: 11.5px;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 10px;
+    font-family: 'DM Mono', monospace;
+  }
+
+  .client-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .client-chip {
+    background: rgba(13,115,119,0.4);
+    color: #7DDDE0;
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    padding: 3px 10px;
+    border-radius: 4px;
+    border: 1px solid rgba(13,115,119,0.6);
+  }
+
+  /* Experience items */
+  .exp-item { margin-bottom: 22px; position: relative; padding-left: 18px; }
+  .exp-item::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 6px;
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--teal);
+    box-shadow: 0 0 0 3px var(--teal-pale);
+  }
+
+  .exp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2px;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .exp-role { font-size: 14px; font-weight: 600; color: var(--dark); }
+  .exp-company { font-size: 12px; color: var(--teal); font-weight: 500; }
+
+  .exp-period {
+    font-size: 10.5px;
+    color: var(--white);
+    background: var(--teal);
+    padding: 2px 9px;
+    border-radius: 12px;
+    font-family: 'DM Mono', monospace;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .exp-bullets { margin-top: 6px; padding-left: 0; list-style: none; }
+  .exp-bullets li {
+    font-size: 12px;
+    color: var(--mid);
+    line-height: 1.6;
+    padding: 2px 0 2px 14px;
+    position: relative;
+  }
+  .exp-bullets li::before {
+    content: '›';
+    position: absolute;
+    left: 0;
+    color: var(--teal);
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  /* Products grid */
+  .products-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .product-card {
+    border: 1.5px solid var(--teal-pale);
+    border-radius: 10px;
+    padding: 14px 16px;
+    background: var(--white);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .product-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 4px; height: 100%;
+    background: var(--teal);
+    border-radius: 10px 0 0 10px;
+  }
+
+  .product-emoji {
+    font-size: 20px;
+    margin-bottom: 6px;
+    display: block;
+  }
+
+  .product-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--dark);
+    margin-bottom: 4px;
+  }
+
+  .product-period {
+    font-size: 10px;
+    color: var(--teal);
+    font-family: 'DM Mono', monospace;
+    margin-bottom: 6px;
+    display: block;
+  }
+
+  .product-desc {
+    font-size: 11px;
+    color: var(--gray);
+    line-height: 1.55;
+  }
+
+  /* AI Release Studio special card */
+  .release-card {
+    border-radius: 10px;
+    background: var(--dark);
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .release-card::before {
+    content: '';
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 160px; height: 160px;
+    border-radius: 50%;
+    border: 30px solid rgba(13,115,119,0.2);
+  }
+
+  .release-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .ai-badge {
+    background: var(--teal);
+    color: var(--white);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 2px 7px;
+    border-radius: 4px;
+  }
+
+  .release-sub {
+    font-size: 11px;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 10px;
+    font-family: 'DM Mono', monospace;
+    position: relative;
+    z-index: 1;
+  }
+
+  .release-bullets { list-style: none; position: relative; z-index: 1; }
+  .release-bullets li {
+    font-size: 11.5px;
+    color: rgba(255,255,255,0.75);
+    line-height: 1.6;
+    padding: 2px 0 2px 14px;
+    position: relative;
+  }
+  .release-bullets li::before {
+    content: '›';
+    position: absolute;
+    left: 0;
+    color: var(--teal-light);
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  /* Divider line between companies */
+  .company-block { margin-bottom: 20px; }
+  .company-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .company-name-badge {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--white);
+    background: var(--mid);
+    padding: 4px 12px;
+    border-radius: 5px;
+    letter-spacing: 0.5px;
+  }
+  .company-line { flex: 1; height: 1px; background: #DDE4E9; }
+  .company-duration {
+    font-size: 10.5px;
+    color: var(--gray);
+    font-family: 'DM Mono', monospace;
+    white-space: nowrap;
+  }
+
+  /* Footer strip */
+  .footer-strip {
+    background: var(--dark);
+    padding: 14px 36px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .footer-strip p { font-size: 11px; color: rgba(255,255,255,0.4); font-family: 'DM Mono', monospace; }
+  .footer-dots { display: flex; gap: 6px; }
+  .footer-dot { width: 8px; height: 8px; border-radius: 50%; }
+
+  @media print {
+    body { background: none; padding: 0; }
+    .page { box-shadow: none; max-width: none; }
+  }
+
+  /* ─── TABLET (≤768px) ─── */
+  @media (max-width: 768px) {
+    body { padding: 0; background: var(--white); }
+
+    .page { box-shadow: none; }
+
+    /* Header stacks vertically */
+    .header {
+      grid-template-columns: 1fr;
+      min-height: unset;
+    }
+
+    .header-left { padding: 28px 20px 24px; }
+
+    .name { font-size: 40px; letter-spacing: 2px; }
+
+    .title-bar { flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+
+    .tagline { font-size: 12px; max-width: 100%; margin-top: 12px; }
+
+    .header-right { padding: 20px; gap: 12px; }
+
+    /* Body stacks: sidebar below main */
+    .body {
+      grid-template-columns: 1fr;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Sidebar after main on mobile (or keep as-is if preferred) */
+    .sidebar {
+      border-right: none;
+      border-top: 2px solid #DDE4E9;
+      padding: 24px 20px;
+      order: 2;
+    }
+
+    .main { padding: 24px 20px; order: 1; }
+
+    /* Products grid: single column */
+    .products-grid { grid-template-columns: 1fr; }
+
+    /* Onsite banner: stack icon */
+    .onsite-banner { flex-direction: column; gap: 10px; }
+
+    .exp-header { flex-direction: column; gap: 6px; align-items: flex-start; }
+
+    .exp-period { align-self: flex-start; }
+
+    /* Company label: wrap */
+    .company-label { flex-wrap: wrap; gap: 6px; }
+    .company-line { display: none; }
+
+    /* Footer */
+    .footer-strip { padding: 14px 20px; flex-direction: column; gap: 8px; text-align: center; }
+  }
+
+  /* ─── SMALL MOBILE (≤480px) ─── */
+  @media (max-width: 480px) {
+    .name { font-size: 32px; }
+
+    .title-pill { font-size: 10px; padding: 4px 10px; }
+    .exp-badge { font-size: 10px; padding: 4px 10px; }
+
+    .section-title { font-size: 15px; }
+
+    .summary-text { font-size: 12px; padding: 12px 14px; }
+
+    .onsite-title { font-size: 12px; }
+
+    .exp-role { font-size: 13px; }
+
+    .exp-bullets li { font-size: 11.5px; }
+
+    .release-card { padding: 14px 16px; }
+
+    .release-title { font-size: 13px; flex-wrap: wrap; }
+
+    .client-chips { gap: 5px; }
+
+    .client-chip { font-size: 10px; padding: 2px 8px; }
+
+    .product-card { padding: 12px 14px; }
+
+    .sidebar-section { margin-bottom: 24px; }
+
+    .contact-text { font-size: 11.5px; }
+
+    .tags-grid { gap: 5px; }
+
+    .tag { font-size: 10px; padding: 3px 7px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-left">
+      <div class="name">Mohamed Haris</div>
+      <div class="title-bar">
+        <span class="title-pill">Lead Software Analyst R&D</span>
+        <span class="exp-badge">8+ Years</span>
+      </div>
+      <p class="tagline">Hospitality Tech specialist leading Retail POS R&D at Agilysys. Expert in AI-driven automation, cloud architecture & cross-product integration.</p>
+    </div>
+    <div class="header-right">
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div class="contact-text">
+          <span class="contact-label">Location</span>
+          No 13, 2nd Cross St, VGP Gokul Nagar<br>Perumbakkam, Chennai – 600100
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div class="contact-text">
+          <span class="contact-label">Phone</span>
+          +91 8523932466
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">✉</div>
+        <div class="contact-text">
+          <span class="contact-label">Email</span>
+          haris.it95@gmail.com
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">💼</div>
+        <div class="contact-text">
+          <span class="contact-label">LinkedIn</span>
+          linkedin.com/in/mohamedharis
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BODY -->
+  <div class="body">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+      <div class="sidebar-section">
+        <div class="sidebar-title">Core Skills</div>
+        <div class="skill-item">
+          <div class="skill-name"><span>Angular 20</span><span>95%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="width:95%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>.NET 8 / Core</span><span>92%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="width:92%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>Microservices</span><span>90%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>Azure Cloud / AKS</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>OpenAI / AI Foundry</span><span>80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>Python Django</span><span>75%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>MS SQL Server</span><span>88%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-title">Technologies</div>
+        <div class="tags-grid">
+          <span class="tag">Angular 20</span>
+          <span class="tag">.NET 8</span>
+          <span class="tag">React JS</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">C# .NET</span>
+          <span class="tag">EF Core</span>
+          <span class="tag">Ocelot GW</span>
+          <span class="tag">MS SQL</span>
+          <span class="tag">Docker</span>
+          <span class="tag">Azure AKS</span>
+          <span class="tag">Azure CI/CD</span>
+          <span class="tag">DevOps</span>
+          <span class="tag gold">OpenAI API</span>
+          <span class="tag gold">AI Foundry</span>
+          <span class="tag gold">Django</span>
+          <span class="tag gold">Playwright</span>
+          <span class="tag">Bootstrap</span>
+          <span class="tag">jQuery</span>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-title">Awards</div>
+        <div class="award-item">
+          <div class="award-icon">🏆</div>
+          <div class="award-text"><strong>Standout Performer</strong><br>Agilysys – 2024</div>
+        </div>
+        <div class="award-item">
+          <div class="award-icon">🏆</div>
+          <div class="award-text"><strong>Super Squad Award</strong><br>Agilysys</div>
+        </div>
+        <div class="award-item">
+          <div class="award-icon">🏆</div>
+          <div class="award-text"><strong>Team Player Award</strong><br>Agilysys</div>
+        </div>
+        <div class="award-item">
+          <div class="award-icon">🏆</div>
+          <div class="award-text"><strong>Extra Mile Award ×2</strong><br>Agilysys</div>
+        </div>
+        <div class="award-item">
+          <div class="award-icon">🏆</div>
+          <div class="award-text"><strong>SPOT Award 2020</strong><br>Virtusa – Special Contribution</div>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-title">Education</div>
+        <div class="edu-item">
+          <div class="edu-degree">B.Tech – Information Technology</div>
+          <div class="edu-school">BSA Crescent Institute of Science & Technology</div>
+          <div class="edu-year">2013 – 2017</div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-degree">Higher Secondary Certificate</div>
+          <div class="edu-school">Tan Academy Hr. Sec. School</div>
+          <div class="edu-year">2012 – 2013</div>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-title">Interests</div>
+        <div class="hobby-grid">
+          <span class="hobby-pill">Cricket</span>
+          <span class="hobby-pill">Music</span>
+          <span class="hobby-pill">Foosball</span>
+          <span class="hobby-pill">Carrom</span>
+          <span class="hobby-pill">Video Editing</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+      <!-- SUMMARY -->
+      <div class="section">
+        <div class="section-title"><span>◈</span> Profile</div>
+        <div class="summary-text">
+          Lead Software Analyst with <strong>8+ years</strong> in hospitality technology at Agilysys, leading the <strong>Retail POS R&D team</strong>. Expert across Retail, Spa (Book4Time), and Golf platforms. Delivered a major <strong>onsite customer go-live in the USA (Nov 2024 – Apr 2025)</strong> supporting Marriott, Streamsong Spa, PGA Golf & Pinehurst Golf Resort. Specialises in AI-driven automation, Azure Kubernetes, Microservices architecture, and OpenAI integration. Creator of Agilysys Release Studio – an AI-powered internal release automation platform.
+        </div>
+      </div>
+
+      <!-- ONSITE HIGHLIGHT -->
+      <div class="section">
+        <div class="section-title"><span>✈</span> Onsite Deployment – USA</div>
+        <div class="onsite-banner">
+          <div class="onsite-icon">🌍</div>
+          <div class="onsite-content">
+            <div class="onsite-title">Customer Go-Live & Integration Specialist – United States</div>
+            <div class="onsite-sub">Nov 25, 2024 – Apr 10, 2025 &nbsp;|&nbsp; Agilysys Inc.</div>
+            <div class="client-chips">
+              <span class="client-chip">Marriott Hotels</span>
+              <span class="client-chip">Streamsong Spa</span>
+              <span class="client-chip">PGA Golf</span>
+              <span class="client-chip">Pinehurst Golf Resort</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EXPERIENCE -->
+      <div class="section">
+        <div class="section-title"><span>◈</span> Experience</div>
+
+        <!-- Agilysys -->
+        <div class="company-block">
+          <div class="company-label">
+            <span class="company-name-badge">Agilysys Inc.</span>
+            <div class="company-line"></div>
+            <span class="company-duration">Dec 2020 – Present · Chennai</span>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-header">
+              <div>
+                <div class="exp-role">Lead Software Analyst (R&D)</div>
+                <div class="exp-company">Agilysys Inc. · On-site</div>
+              </div>
+              <span class="exp-period">Jul 2024 – Present</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Leading Retail POS R&D team — driving product innovation across Retail, Spa & Golf platforms (Angular 20, .NET 8, AKS, Microservices).</li>
+              <li>Built Agilysys Release Studio — AI-powered internal tool automating the full release lifecycle (requirement analysis, feature build, testing, bug triaging).</li>
+              <li>Deployed onsite in USA (Nov 2024 – Apr 2025) for enterprise go-lives with Marriott, PGA Golf & Pinehurst Golf Resort.</li>
+              <li>Managing multi-tenant Azure Kubernetes deployments with full CI/CD automation via Azure DevOps.</li>
+            </ul>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-header">
+              <div>
+                <div class="exp-role">Senior Software Analyst (R&D)</div>
+                <div class="exp-company">Agilysys Inc. · On-site</div>
+              </div>
+              <span class="exp-period">Dec 2021 – Jun 2024</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Led full-stack development of Angular SPA modules & .NET Core Web API microservices for Retail POS, Spa & Golf.</li>
+              <li>Championed TDD practices, Ocelot Gateway implementation & Docker containerisation.</li>
+            </ul>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-header">
+              <div>
+                <div class="exp-role">Software Analyst (R&D)</div>
+                <div class="exp-company">Agilysys Inc. · On-site</div>
+              </div>
+              <span class="exp-period">Dec 2020 – Nov 2021</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Full-stack development on Versa PMS (Dec 2020 – Jun 2021), then transitioned to Retail POS, Spa & Golf platforms.</li>
+              <li>Built foundational microservices using Angular, .NET Core 3.1, Entity Framework, MS SQL.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Virtusa -->
+        <div class="company-block">
+          <div class="company-label">
+            <span class="company-name-badge">Virtusa</span>
+            <div class="company-line"></div>
+            <span class="company-duration">Apr 2019 – Dec 2020 · Chennai</span>
+          </div>
+          <div class="exp-item">
+            <div class="exp-header">
+              <div>
+                <div class="exp-role">Engineer Technology</div>
+                <div class="exp-company">Virtusa · On-site</div>
+              </div>
+              <span class="exp-period">Apr 2019 – Dec 2020</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Built Citi Bank TechFacE — facility condition tracking app for Citi Group (ASP.NET MVC, WCF, AJAX, MS SQL).</li>
+              <li>Developed Citi Bank Activity Dashboard — chart-based internal activity tracker (React JS, Bootstrap, Web API).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI RELEASE STUDIO -->
+      <div class="section">
+        <div class="section-title"><span>◈</span> Flagship Project</div>
+        <div class="release-card">
+          <div class="release-title">
+            Agilysys Release Studio
+            <span class="ai-badge">AI Powered</span>
+          </div>
+          <div class="release-sub">2024 – Present &nbsp;·&nbsp; Creator & Lead Developer &nbsp;·&nbsp; Internal Tool</div>
+          <ul class="release-bullets">
+            <li>Internal AI platform integrating OpenAI API & Azure AI Foundry to automate the end-to-end software release lifecycle.</li>
+            <li>Automates: requirement analysis, feature development, unit test generation, Playwright UI testing, bug fixes, bug analysis & intelligent triaging.</li>
+            <li>Significantly reduced release cycle time across the Agilysys engineering organisation.</li>
+            <li>Stack: Angular 20 · .NET 8 · Python Django · OpenAI API · Azure AI Foundry · Azure CI/CD · Playwright</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- PRODUCTS -->
+      <div class="section">
+        <div class="section-title"><span>◈</span> Agilysys Products</div>
+        <div class="products-grid">
+          <div class="product-card">
+            <span class="product-emoji">🛒</span>
+            <div class="product-name">Retail POS <span style="font-size:10px;background:#E0F4F4;color:#0D7377;padding:2px 6px;border-radius:4px;font-weight:600;">LEAD</span></div>
+            <span class="product-period">Jul 2021 – Present</span>
+            <div class="product-desc">All-in-one hospitality retail platform unifying inventory, sales & guest folios. Integrated with PMS, POS & payment gateways. Multi-property with gift card management & AI-driven upsells via Guestsense.ai.</div>
+          </div>
+          <div class="product-card">
+            <span class="product-emoji">💆</span>
+            <div class="product-name">Spa – Book4Time</div>
+            <span class="product-period">Jul 2021 – Present</span>
+            <div class="product-desc">Cloud spa management platform used by Marriott, Hilton, Hyatt & Four Seasons. Features RevStream Analytics (ISPA Innovate Award winner) for real-time multi-property revenue visibility & forecasting.</div>
+          </div>
+          <div class="product-card">
+            <span class="product-emoji">⛳</span>
+            <div class="product-name">Golf Platform</div>
+            <span class="product-period">Jul 2021 – Present</span>
+            <div class="product-desc">Enterprise cloud golf management used by 13 of the top 20 US resort courses (Golfweek 2024). Unifies tee times, pro shop, tournaments & AI-driven dynamic pricing via Guestsense.ai.</div>
+          </div>
+          <div class="product-card">
+            <span class="product-emoji">🏨</span>
+            <div class="product-name">Versa PMS</div>
+            <span class="product-period">Dec 2020 – Jun 2021</span>
+            <div class="product-desc">Next-gen property management system for hotels, resorts & casinos. Multi-tenant Azure cloud platform on Microservices architecture with Angular SPA + .NET Core Web API backend.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer-strip">
+    <p>Mohamed Haris · Updated May 2026 · haris.it95@gmail.com</p>
+    <div class="footer-dots">
+      <div class="footer-dot" style="background:#0D7377"></div>
+      <div class="footer-dot" style="background:#14A0A5"></div>
+      <div class="footer-dot" style="background:#D4A017"></div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
